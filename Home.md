@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/11555816/183307875-d93069bd-6b6b-4bb8-904c-713e5289802d.png)
 
-Once installed, you can find this in Blender's `Add` menu, under the `Light` section.
+Once installed, you can find the light rig in Blender's `Add` menu, under the `Light` section.
 
 # Installation
 
