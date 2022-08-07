@@ -1,6 +1,6 @@
 # Introduction
 
-**Light Rig** is a Blender add-on that provides the ability to easily add a three point lighting rig. The lighting rig can then be adjusted through 
+**Light Rig** is a Blender add-on that provides the ability to easily add a three point lighting rig. 
 
 ![image](https://user-images.githubusercontent.com/11555816/183307875-d93069bd-6b6b-4bb8-904c-713e5289802d.png)
 
